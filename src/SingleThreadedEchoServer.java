@@ -33,4 +33,6 @@ public class SingleThreadedEchoServer {
         } catch (IOException e) {
             System.err.println("Server error: " + e.getMessage());
         }
+    }
+}
    
