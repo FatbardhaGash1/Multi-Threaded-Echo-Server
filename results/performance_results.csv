@@ -1,0 +1,3 @@
+server,clients,messages_per_client,total_messages,total_time_ms,average_latency_ms,messages_per_second
+Single-threaded,20,50,1000,186.39,1.4397,5364.99
+Multi-threaded,20,50,1000,43.99,0.4375,22730.79
